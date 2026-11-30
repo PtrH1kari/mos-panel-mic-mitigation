@@ -1,0 +1,1 @@
+SUBSYSTEM=="sound", KERNEL=="pcmC*D*c", TAG-="uaccess", MODE="0000"
